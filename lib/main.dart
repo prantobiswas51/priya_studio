@@ -201,7 +201,7 @@ class _LoginPageState extends State<LoginPage> {
     final bool ok = await launchUrl(uri, mode: LaunchMode.externalApplication);
     if (!ok && mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Could not open forgot password page.')),
+        const SnackBar(content: Text('Could not open forgot password page. Use web browser.')),
       );
     }
   }
